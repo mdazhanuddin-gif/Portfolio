@@ -5,5 +5,10 @@
   "scripts": {
     "build": "node make-cases.js && node build.js public/index.html"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "animejs": "^5.0.1"
+  }
 }

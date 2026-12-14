@@ -1,7 +1,7 @@
 // Rebuild Azhan-Portfolio.html from pages/*.html + assets/*. New files are appended after the original order.
 const fs=require('fs'),path=require('path');
 const dir=__dirname, shell=JSON.parse(fs.readFileSync(path.join(dir,'shell.json'),'utf8'));
-const mime={'.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.pdf':'application/pdf'};
+const mime={'.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.pdf':'application/pdf','.js':'text/javascript'};
 const pageNames=[...shell.pageOrder,...fs.readdirSync(path.join(dir,'pages')).filter(f=>f.endsWith('.html')).map(f=>f.replace(/\.html$/,'')).filter(n=>!shell.pageOrder.includes(n))];
 const pages={};for(const n of pageNames)pages[n]=fs.readFileSync(path.join(dir,'pages',n+'.html'),'utf8');
 const all=fs.readdirSync(path.join(dir,'assets')).map(f=>'assets/'+f);

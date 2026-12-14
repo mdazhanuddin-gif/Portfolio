@@ -396,4 +396,8 @@ for (const f of fs.readdirSync(casesDir).filter(f => f.endsWith('.js')).sort()) 
   console.log('wrote resume');
 }
 
-function withMail(html){const snip=require('fs').readFileSync(require('path').join(__dirname,'partials','email-dialog.html'),'utf8');return /<\/body>/.test(html)?html.replace(/<\/body>(?![\s\S]*<\/body>)/,snip+'</body>'):html+snip}
+function withMail(html){const rd=f=>require('fs').readFileSync(require('path').join(__dirname,'partials',f),'utf8');const snip=rd('email-dialog.html')+motionBlock();return /<\/body>/.test(html)?html.replace(/<\/body>(?![\s\S]*<\/body>)/,()=>snip+'</body>'):html+snip}
+function motionBlock(){return '<!--am-motion-->'+require('fs').readFileSync(require('path').join(__dirname,'partials','motion.html'),'utf8')+'<!--/am-motion-->'}
+// keep the home page's copy of the shared anime.js motion in sync
+{const ip=require('path').join(__dirname,'pages','index.html');let ix=require('fs').readFileSync(ip,'utf8');const b=motionBlock();
+ ix=/<!--am-motion-->[\s\S]*<!--\/am-motion-->/.test(ix)?ix.replace(/<!--am-motion-->[\s\S]*<!--\/am-motion-->/,()=>b):ix.replace(/<\/body>(?![\s\S]*<\/body>)/,()=>b+'</body>');require('fs').writeFileSync(ip,ix)}
