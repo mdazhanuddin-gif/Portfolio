@@ -49,7 +49,7 @@ module.exports = (esc, cases) => {
 <p class="lead">Experienced in taking products from research and early concepts through design, developer handoff and testing. Recent work includes AI-powered simulation tools, LLM prompt design and building functional frontends with Claude Code.</p>
 </div>
 <div class="rs-hero-reach">
-<div class="rs-actions"><a class="rs-btn rs-primary" href="{{assets/Md_Azhanuddin.pdf}}" download="Md_Azhanuddin.pdf">Download PDF <span aria-hidden="true">↓</span></a><a class="rs-btn" href="mailto:mdazhanuddin@gmail.com">Email <span aria-hidden="true">↗</span></a><a class="rs-btn" href="https://www.linkedin.com/in/mdazhanuddin_31">LinkedIn <span aria-hidden="true">↗</span></a></div>
+<div class="rs-actions"><a class="rs-btn rs-primary" href="{{assets/Md_Azhanuddin.pdf}}" download="Md_Azhanuddin.pdf">Download PDF <span aria-hidden="true">↓</span></a><a class="rs-btn" href="mailto:mdazhanuddin@gmail.com">Email <span aria-hidden="true">↗</span></a><a class="rs-btn" href="https://www.linkedin.com/in/mdazhanuddin">LinkedIn <span aria-hidden="true">↗</span></a></div>
 <p class="rs-contact"><a href="tel:+919540899323">+91 9540 899 323</a> · <a href="mailto:mdazhanuddin@gmail.com">mdazhanuddin@gmail.com</a></p>
 </div>
 <dl class="rs-hero-facts"><div><dt>Experience</dt><dd><span data-exp>3 years 6 months</span></dd></div><div><dt>Products designed</dt><dd>${cases.length} case studies</dd></div><div><dt>Based in</dt><dd>Bengaluru, India</dd></div><div><dt>Education</dt><dd>BSc. Animation and Filmmaking</dd></div></dl>
