@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="t"><title id="t">Md Azhanuddin</title>
+<rect x="24" y="24" width="976" height="976" rx="220" fill="#0b0b0a"/>
+<rect x="24" y="24" width="976" height="976" rx="220" fill="none" stroke="#f4f1ea" stroke-opacity=".38" stroke-width="20"/>
+<g fill="#f4f1ea">
+<path d="M402 305h34L588 718h-72L404 396 305 662c-12 30-6 44 30 44v12H240v-12c34 0 46-14 58-44z"/>
+<path d="M336 552h158v12H332z"/>
+<path d="M522 305h258L580 670l-14-38 164-311H578c-30 0-44 20-48 70h-10z"/>
+<path d="M540 718l20-12h134c56 0 78-28 86-78h12l-6 90z"/>
+</g></svg>

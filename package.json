@@ -1,0 +1,9 @@
+{
+  "name": "azhan-portfolio",
+  "private": true,
+  "description": "Md Azhanuddin portfolio. Edit pages/, cases/, resume.js or assets/, then build.",
+  "scripts": {
+    "build": "node make-cases.js && node build.js public/index.html"
+  },
+  "engines": { "node": ">=18" }
+}

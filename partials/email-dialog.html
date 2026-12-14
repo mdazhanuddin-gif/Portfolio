@@ -1,0 +1,63 @@
+<dialog class="mail-dlg" id="mailDlg" aria-labelledby="mailDlgTitle">
+<form class="mail-card" method="dialog" novalidate>
+<header class="mail-head"><div><p class="mail-kicker">Email</p><h2 id="mailDlgTitle">Write to Md Azhanuddin</h2><p class="mail-sub">Write your note here, then pick where to send it from. Nothing is sent by this site.</p></div>
+<button class="mail-x" type="submit" value="close" aria-label="Close">&times;</button></header>
+<div class="mail-to"><span>To</span><b>mdazhanuddin@gmail.com</b><button type="button" class="mail-copy" data-copy>Copy</button></div>
+<label class="mail-f"><span>Subject</span><input name="subject" autocomplete="off" placeholder="Hello from your portfolio"></label>
+<label class="mail-f"><span>Message</span><textarea name="body" rows="5" placeholder="A line about your product, role or question"></textarea></label>
+<p class="mail-label">Send with</p>
+<div class="mail-apps">
+<a class="mail-app" data-app="gmail" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 12 13l9-6.5M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg><span>Gmail<small>Opens in a new tab</small></span></a>
+<a class="mail-app" data-app="outlook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg><span>Outlook<small>Opens in a new tab</small></span></a>
+<a class="mail-app" data-app="mailto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg><span>Mail app<small>Your default email app</small></span></a>
+<button class="mail-app" type="button" data-copy-all><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><span>Copy message<small>Address and text</small></span></button>
+</div>
+<p class="mail-status" role="status" aria-live="polite"></p>
+</form></dialog>
+<style>
+.mail-dlg{padding:0;border:0;background:transparent;color:#f1eee6;max-width:min(36rem,calc(100vw - 2rem));width:100%;max-height:calc(100dvh - 2rem);overflow:auto;overscroll-behavior:contain}
+.mail-dlg::backdrop{background:#050505b8;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mail-dlg[open]{animation:mail-in .32s cubic-bezier(.2,.7,.2,1)}
+.mail-dlg[open]::backdrop{animation:mail-fade .32s ease}
+@keyframes mail-in{from{opacity:0;translate:0 12px;scale:.98}}@keyframes mail-fade{from{opacity:0}}
+.mail-card{display:grid;gap:1rem;padding:clamp(1.25rem,3vw,1.75rem);background:#121211;border:1px solid #ffffff1f;border-radius:18px;box-shadow:0 30px 80px -20px #000}
+.mail-head{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.mail-kicker{margin:0 0 .3rem;font-size:.8rem;color:#d8c58f}
+.mail-head h2{margin:0;font-family:var(--display,Georgia,serif);font-weight:400;font-size:clamp(1.5rem,3vw,1.9rem);line-height:1.1;color:#f6f3ea}
+.mail-sub{margin:.45rem 0 0;font-size:.9rem;line-height:1.5;color:#a9a597}
+.mail-x{flex:none;width:2.25rem;height:2.25rem;border-radius:10px;border:1px solid #ffffff1f;background:#1a1a18;color:#d9d4c8;font-size:1.3rem;line-height:1;cursor:pointer}
+.mail-x:hover{background:#22221f;color:#fff}
+.mail-to{display:flex;align-items:center;gap:.75rem;padding:.7rem .85rem;border:1px solid #ffffff14;border-radius:10px;background:#0d0d0c;font-size:.9rem}
+.mail-to span{color:#8f8b7f}.mail-to b{font-weight:500;flex:1;min-width:0;overflow-wrap:anywhere}
+.mail-copy{border:1px solid #ffffff24;background:none;color:#e9e4d6;border-radius:8px;padding:.3rem .65rem;font:inherit;font-size:.8rem;cursor:pointer}
+.mail-copy:hover{border-color:#d8c58f99}
+.mail-f{display:grid;gap:.4rem;font-size:.85rem;color:#a9a597}
+.mail-f input,.mail-f textarea{font:inherit;font-size:.95rem;color:#f1eee6;background:#0d0d0c;border:1px solid #ffffff1f;border-radius:10px;padding:.7rem .8rem;resize:vertical}
+.mail-f input:focus-visible,.mail-f textarea:focus-visible,.mail-app:focus-visible,.mail-x:focus-visible,.mail-copy:focus-visible{outline:2px solid #d8c58f;outline-offset:2px}
+.mail-label{margin:.25rem 0 -.4rem;font-size:.85rem;color:#a9a597}
+.mail-apps{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.mail-app{display:flex;align-items:center;gap:.75rem;padding:.8rem .9rem;border:1px solid #ffffff1a;border-radius:12px;background:#171715;color:#f1eee6;text-decoration:none;font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s,translate .2s}
+.mail-app:hover{border-color:#d8c58f80;background:#1c1c19;translate:0 -1px}
+.mail-app svg{flex:none;width:20px;height:20px;fill:none;stroke:#d8c58f;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.mail-app span{display:grid;gap:.1rem;font-size:.95rem}.mail-app small{font-size:.75rem;color:#8f8b7f}
+.mail-status{margin:-.4rem 0 0;min-height:1em;font-size:.82rem;color:#9fc29a}
+@media(max-width:520px){.mail-apps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mail-dlg[open],.mail-dlg[open]::backdrop{animation:none}.mail-app{transition:none}}
+</style>
+<script>
+(()=>{const d=document.getElementById('mailDlg');if(!d||!d.showModal)return;const TO='mdazhanuddin@gmail.com';const f=d.querySelector('form');const st=d.querySelector('.mail-status');let opener=null;
+const val=n=>f.elements[n].value.trim();const enc=encodeURIComponent;
+const links=()=>{const su=val('subject'),bo=val('body');
+  d.querySelector('[data-app=gmail]').href='https://mail.google.com/mail/?view=cm&fs=1&to='+enc(TO)+(su?'&su='+enc(su):'')+(bo?'&body='+enc(bo):'');
+  d.querySelector('[data-app=outlook]').href='https://outlook.live.com/mail/0/deeplink/compose?to='+enc(TO)+(su?'&subject='+enc(su):'')+(bo?'&body='+enc(bo):'');
+  d.querySelector('[data-app=mailto]').href='mailto:'+TO+((su||bo)?'?'+[su&&'subject='+enc(su),bo&&'body='+enc(bo)].filter(Boolean).join('&'):'')};
+f.addEventListener('input',links);links();
+const copy=async(t,msg)=>{try{await navigator.clipboard.writeText(t);st.textContent=msg}catch(e){st.textContent='Copy failed. The address is '+TO}};
+d.querySelector('[data-copy]').addEventListener('click',()=>copy(TO,'Email address copied'));
+d.querySelector('[data-copy-all]').addEventListener('click',()=>{const su=val('subject'),bo=val('body');copy('To: '+TO+(su?'\nSubject: '+su:'')+(bo?'\n\n'+bo:''),'Address and message copied')});
+d.querySelectorAll('a.mail-app').forEach(a=>a.addEventListener('click',()=>{st.textContent='Opening '+a.querySelector('span').firstChild.textContent.trim()+'…';setTimeout(()=>d.close(),400)}));
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+d.addEventListener('close',()=>{st.textContent='';opener&&opener.focus&&opener.focus()});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a||d.contains(a)||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();opener=a;links();d.showModal();f.elements.subject.focus()});
+})();
+</script>

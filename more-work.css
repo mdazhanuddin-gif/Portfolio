@@ -1,0 +1,32 @@
+
+/* More work: four further projects, each screen inside a drawn device frame. */
+.more-work{padding-block:clamp(4rem,9vw,8rem) clamp(2rem,5vw,4rem);border-top:1px solid #343434}
+.more-work .section-heading{margin-bottom:clamp(2rem,4vw,3.5rem)}
+.more-work h2{font-family:var(--display);font-weight:400;letter-spacing:-.045em;font-size:clamp(2.6rem,6vw,5.6rem);line-height:1}
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,3vw,2.5rem)}
+.more-card{display:flex;flex-direction:column;border:1px solid var(--line);background:#121212;transition:border-color .3s ease,transform .45s cubic-bezier(.2,.75,.28,1.08)}
+.more-card:hover,.more-card:focus-within{border-color:#8a8a8a;transform:translateY(-4px)}
+.more-stage{position:relative;display:block;aspect-ratio:1.72;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#2b2b29,#121212 72%);isolation:isolate}
+.more-stage::after{content:"";position:absolute;inset:auto 8% 9%;height:9%;background:radial-gradient(ellipse,#0009,transparent 70%);z-index:-1}
+.device{position:absolute;display:block}
+.device .screen{display:block;overflow:hidden;background:#0c0c0c}
+.device img,.device svg{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.monitor .screen{border:clamp(4px,.7vw,8px) solid #1d1d1d;border-radius:6px;box-shadow:0 0 0 1px #4a4a4a,0 18px 40px #000b;aspect-ratio:16/10}
+.monitor::after{content:"";display:block;width:18%;height:clamp(14px,2.6vw,30px);margin:0 auto;background:linear-gradient(90deg,#3a3a3a,#5c5c5c,#3a3a3a);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}
+.laptop .screen{border:clamp(4px,.6vw,7px) solid #1a1a1a;border-bottom-width:clamp(7px,1vw,11px);border-radius:7px 7px 0 0;box-shadow:0 0 0 1px #4a4a4a;aspect-ratio:16/10}
+.laptop::after{content:"";display:block;height:clamp(6px,1vw,11px);margin-inline:-7%;border-radius:0 0 12px 12px;background:linear-gradient(#8d8d8d,#4b4b4b 60%,#2a2a2a);box-shadow:0 16px 28px #000a}
+.device{transition:translate .5s cubic-bezier(.2,.75,.28,1.08)}
+.more-card:hover .device.back,.more-card:focus-within .device.back{translate:-6px -4px}
+.more-card:hover .device.front,.more-card:focus-within .device.front{translate:6px 4px}
+/* Individual compositions */
+.compose-studio .back{width:64%;left:7%;top:10%}.compose-studio .front{width:46%;right:7%;bottom:13%}
+.compose-eco .front{width:70%;left:15%;top:12%}
+.compose-fleet .front{width:70%;left:15%;top:12%}
+.compose-scopely .back{width:62%;right:7%;top:9%}.compose-scopely .front{width:46%;left:7%;bottom:13%}
+.stage-tag{position:absolute;left:.75rem;top:.7rem;z-index:2;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#d9d6cf;background:#080808cc;border:1px solid #5a5a5a;padding:.2rem .5rem}
+.more-copy{padding:clamp(1.2rem,2.5vw,2rem);flex:1}
+.more-copy h3{font-family:var(--display);font-weight:400;letter-spacing:-.045em;font-size:clamp(1.7rem,2.8vw,2.6rem);line-height:1.05;margin:.45rem 0 .6rem}
+.more-copy p:last-child{color:var(--smoke);max-width:46ch}
+.more-card .project-link{margin-top:auto}
+@media(max-width:760px){.more-grid{grid-template-columns:1fr}.more-stage{aspect-ratio:1.5}}
+@media(prefers-reduced-motion:reduce){.more-card,.device{transition:none}.more-card:hover{transform:none}}
