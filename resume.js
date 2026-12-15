@@ -58,7 +58,7 @@ module.exports = (esc, cases) => {
 ${roles.map(r => `<li class="rs-role${r.current ? ' rs-now' : ''}"><div class="rs-when"><span>${r.when}</span>${r.current ? '<em>Current</em>' : ''}</div><div class="rs-body"><h3>${r.title}</h3><p class="rs-org">${esc(r.org)} · ${r.place}</p><ul class="rs-points">${r.points.map(p => `<li>${p}</li>`).join('')}</ul>${r.work ? `<div class="rs-related"><span>Case studies</span>${r.work.map(chip).join('')}</div>` : ''}</div></li>`).join('\n')}
 </ol></section>
 <section id="skills" class="rs-cols"><div><h2>Core skills</h2>${skills.map(([l, s]) => tags(l, s)).join('')}</div><div><h2>Tools</h2>${tools.map(([l, s]) => tags(l, s)).join('')}</div></section>
-<section id="education"><h2>Education</h2><div class="rs-edu"><div class="rs-when"><span>2021</span></div><div><h3>BSc. Animation and Filmmaking</h3><p class="rs-org">Picasso Animation College · Bengaluru</p></div></div></section>
+<section id="education"><h2>Education</h2><div class="rs-edu"><div class="rs-when"><span>2021</span></div><div><h3>BSc. Animation and Filmmaking</h3><p class="rs-org">Singhania University</p></div></div></section>
 <a class="text-link" href="?view=index#contents">See the selected work ↗</a>
 </main><script>(()=>{/* product-design roles: Sep 2022 – Jul 2024 and May 2025 – today, completed months */
 const now=new Date(),m=(y,mo)=>y*12+mo,cur=m(now.getFullYear(),now.getMonth())-m(2025,4)+(now.getDate()>=1?0:0);
